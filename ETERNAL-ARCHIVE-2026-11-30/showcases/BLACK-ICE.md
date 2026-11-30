@@ -1,23 +1,29 @@
-# BLACK-ICE // TOXIC MATRIX
+# BLACK-ICE // 🧊 TOXIC MATRIX
 
-> PHANTOM LABS · ARCHIVE RECORD · 6
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
+## ⚡ Overview
+
 Offline demonstration and research review console.
 
-## Build record
-- Recorded candidate: 6
-- Original package: `BLACKICE-TOXIC-MATRIX-CONSOLE-v6.zip`
-- Source bytes and runtime verification: pending.
+## 🧰 Beginner setup
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
 
-## Example: offline archive integrity
+## 🧪 Offline practice
+
+Review synthetic laboratory observations.
+
+The following generic example creates a local practice note; it does not install or execute BLACK-ICE:
+
 ```bash
-sha256sum -- "BLACKICE-TOXIC-MATRIX-CONSOLE-v6.zip"
-unzip -l "BLACKICE-TOXIC-MATRIX-CONSOLE-v6.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/BLACK-ICE/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

@@ -1,23 +1,29 @@
-# DORKREIGN // TOXIC INDEX
+# DORKREIGN // ☣️ TOXIC INDEX
 
-> PHANTOM LABS · ARCHIVE RECORD · 0.6
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Search research interface; part of the Toxic Trilogy.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 0.6
-- Original package: `DORKREIGN-TOXIC-INDEX-v0.6.zip`
-- Source bytes and runtime verification: pending.
+Keyword research and query organization.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Organize a fictional research topic and review saved text locally.
+
+The following generic example creates a local practice note; it does not install or execute DORKREIGN:
+
 ```bash
-sha256sum -- "DORKREIGN-TOXIC-INDEX-v0.6.zip"
-unzip -l "DORKREIGN-TOXIC-INDEX-v0.6.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/DORKREIGN/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

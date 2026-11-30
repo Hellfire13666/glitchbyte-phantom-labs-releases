@@ -1,23 +1,29 @@
-# DEADWIRE // TOXIC SIGNAL
+# DEADWIRE // 🔴 TOXIC SIGNAL
 
-> PHANTOM LABS · ARCHIVE RECORD · 1.2
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Public-source research interface in the Toxic Trilogy.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 1.2
-- Original package: `DEADWIRE-TOXIC-SIGNAL-v1.2.zip`
-- Source bytes and runtime verification: pending.
+Crimson-themed terminal research interface.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Review a local sample text collection.
+
+The following generic example creates a local practice note; it does not install or execute DEADWIRE:
+
 ```bash
-sha256sum -- "DEADWIRE-TOXIC-SIGNAL-v1.2.zip"
-unzip -l "DEADWIRE-TOXIC-SIGNAL-v1.2.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/DEADWIRE/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

@@ -1,23 +1,29 @@
-# DEADBYTE // DIGITAL AFTERLIFE
+# DEADBYTE // 💀 DIGITAL AFTERLIFE
 
-> PHANTOM LABS · ARCHIVE RECORD · 3.18
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Historical research and archive preservation workstation.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 3.18
-- Original package: `DEADBYTE-v3_18-ARCHIVE-IT-LIVE-REAPER-PACK.zip`
-- Source bytes and runtime verification: pending.
+Historical records, newspaper research and archive preservation.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Organize public-domain historical documents in a local research folder.
+
+The following generic example creates a local practice note; it does not install or execute DEADBYTE:
+
 ```bash
-sha256sum -- "DEADBYTE-v3_18-ARCHIVE-IT-LIVE-REAPER-PACK.zip"
-unzip -l "DEADBYTE-v3_18-ARCHIVE-IT-LIVE-REAPER-PACK.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/DEADBYTE/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

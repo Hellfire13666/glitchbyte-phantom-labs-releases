@@ -1,23 +1,29 @@
-# TOXICSTING // WORD SEARCH
+# TOXICSTING // 🦂 WORD SEARCH
 
-> PHANTOM LABS · ARCHIVE RECORD · 1.0
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Keyword research; excludes rejected username editions.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 1.0
-- Original package: `TOXICSTING-WORD-SEARCH-v1.0.zip`
-- Source bytes and runtime verification: pending.
+Topic-oriented word research, separate from username discovery.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Use a fictional topic to practice organizing keywords.
+
+The following generic example creates a local practice note; it does not install or execute TOXICSTING:
+
 ```bash
-sha256sum -- "TOXICSTING-WORD-SEARCH-v1.0.zip"
-unzip -l "TOXICSTING-WORD-SEARCH-v1.0.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/TOXICSTING/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

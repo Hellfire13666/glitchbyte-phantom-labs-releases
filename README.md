@@ -60,6 +60,16 @@ The [public Master Hub v0.3.0 release](https://github.com/Hellfire13666/glitchby
 
 The owner's [official HEXBAZAAR Live Command Deck v0.1.0](https://github.com/Hellfire13666/hexbazaar-live-command-deck-2026/releases/tag/v0.1.0) is now backed up as a physically verified ZIP and checksum in the [versioned HEXBAZAAR Installer Vault folder](installers/hexbazaar-live-command-deck/v0.1.0/). The [approved archive workflow #39674856072](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39674856072) completed successfully. **All three earlier published installer archives remain preserved.** HEXBAZAAR Deck is a companion to the owner's separately installed live research engine.
 
+
+<!-- ETERNAL-ARCHIVE:START -->
+## ⚡ ETERNAL ARCHIVE // November 2026
+
+Ten project documentation records, with technical descriptions and recovery references. This collection is a documentation archive, separate from verified executable backups.
+
+[Collection index](ETERNAL-ARCHIVE-2026-11-30/README.md) · [Recovery guide](ETERNAL-ARCHIVE-2026-11-30/docs/RESTORE_GUIDE.md) · [Manifest](ETERNAL-ARCHIVE-2026-11-30/latest.json) · [Documentation checksums](ETERNAL-ARCHIVE-2026-11-30/SHA256SUMS)
+
+<!-- ETERNAL-ARCHIVE:END -->
+
 ## 🚪 Phantom Backup HQ doors
 
 | Destination | Open |

@@ -1,23 +1,29 @@
-# GHOSTSTORM // DEAD AIR PROTOCOL
+# GHOSTSTORM // 👻 DEAD AIR PROTOCOL
 
-> PHANTOM LABS · ARCHIVE RECORD · 2.1
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Public-data console with geographic and historical research views.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 2.1
-- Original package: `GHOSTSTORM-DEAD-AIR-PROTOCOL-v2.1-RECOVERY-20261124T021134Z.zip`
-- Source bytes and runtime verification: pending.
+Geographic and historical public information research.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Review a fictional map-data sample without external requests.
+
+The following generic example creates a local practice note; it does not install or execute GHOSTSTORM:
+
 ```bash
-sha256sum -- "GHOSTSTORM-DEAD-AIR-PROTOCOL-v2.1-RECOVERY-20261124T021134Z.zip"
-unzip -l "GHOSTSTORM-DEAD-AIR-PROTOCOL-v2.1-RECOVERY-20261124T021134Z.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/GHOSTSTORM/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

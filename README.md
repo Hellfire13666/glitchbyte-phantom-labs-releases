@@ -62,12 +62,26 @@ The owner's [official HEXBAZAAR Live Command Deck v0.1.0](https://github.com/Hel
 
 
 <!-- ETERNAL-ARCHIVE:START -->
-## ⚡ ETERNAL ARCHIVE // November 2026
+## ⚡ ETERNAL ARCHIVE // TEN PROJECTS
 
-Ten project documentation records, with technical descriptions and recovery references. This collection is a documentation archive, separate from verified executable backups.
+**Preserve the byte. Archive the legacy.**
+
+| Project | Showcase | Build record |
+| --- | --- | --- |
+| **DORKREIGN** · Toxic Index | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md) |
+| **TOXICSTING** · Word Search | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md) |
+| **DEADWIRE** · Toxic Signal | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md) |
+| **DEADBYTE** · Digital Afterlife | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md) |
+| **GHOSTSTORM** · Dead Air Protocol | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md) |
+| **RAINBOW** · Terminal Add-on | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md) |
+| **NEMESIS** · Security Lab | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md) |
+| **BLACK-ICE** · Toxic Matrix | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md) |
+| **VOIDSTING** · Scorpion | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md) |
+| **BLACKSWARM** · Skull Swarm | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md) |
 
 [Collection index](ETERNAL-ARCHIVE-2026-11-30/README.md) · [Recovery guide](ETERNAL-ARCHIVE-2026-11-30/docs/RESTORE_GUIDE.md) · [Manifest](ETERNAL-ARCHIVE-2026-11-30/latest.json) · [Documentation checksums](ETERNAL-ARCHIVE-2026-11-30/SHA256SUMS)
 
+Archive status: documentation collection; executable backups are indexed separately after verification.
 <!-- ETERNAL-ARCHIVE:END -->
 
 ## 🚪 Phantom Backup HQ doors

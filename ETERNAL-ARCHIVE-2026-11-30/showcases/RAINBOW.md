@@ -1,23 +1,29 @@
-# RAINBOW // TERMINAL ADD-ON
+# RAINBOW // 🌈 TERMINAL ADD-ON
 
-> PHANTOM LABS · ARCHIVE RECORD · 0.3
+> GLITCHBYTE PHANTOM LABS · PROJECT SHOWCASE
 
-## Identity
-Multisource reader and terminal presentation workflow.
+## ⚡ Overview
 
-## Build record
-- Recorded candidate: 0.3
-- Original package: `SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip`
-- Source bytes and runtime verification: pending.
+Color-coded terminal presentation and source reading.
 
-## Recovery recipe
-Obtain the original package from the owner’s archive. Inspect contents before extraction, compare its SHA-256 with a trusted release checksum, and extract into an isolated directory. Consult the original README for dependencies and actual launch flags. Do not replace an existing installation.
+## 🧰 Beginner setup
 
-## Example: offline archive integrity
+Use the approved original distribution for this project. Read its README for the supported operating system, dependencies and startup procedure. Keep the original installation separate from experimental copies.
+
+## 🧪 Offline practice
+
+Review a local text sample in the terminal.
+
+The following generic example creates a local practice note; it does not install or execute RAINBOW:
+
 ```bash
-sha256sum -- "SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip"
-unzip -l "SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip"
+mkdir -p "$HOME/phantom-practice"
+printf '%s\n' 'Fictional laboratory sample' > "$HOME/phantom-practice/sample.txt"
+cat "$HOME/phantom-practice/sample.txt"
 ```
 
-## Test and troubleshooting
-An archive listing is not a runtime test. If the package or trusted checksum is missing, retain the record as pending. Do not publish private research data or credentials.
+## 📦 Release and recovery
+
+[Build reference](../snapshots/RAINBOW/BUILD-RECORD.md) · [Archive index](../README.md)
+
+Original executable distribution and tool-specific startup instructions are not verified in this archive. Do not treat this page as an installer.

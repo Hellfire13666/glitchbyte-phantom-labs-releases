@@ -1,0 +1,72 @@
+[
+  {
+    "tool": "DORKREIGN",
+    "title": "TOXIC INDEX",
+    "candidate_version": "0.6",
+    "archive": "DORKREIGN-TOXIC-INDEX-v0.6.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "TOXICSTING",
+    "title": "WORD SEARCH",
+    "candidate_version": "1.0",
+    "archive": "TOXICSTING-WORD-SEARCH-v1.0.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "DEADWIRE",
+    "title": "TOXIC SIGNAL",
+    "candidate_version": "1.2",
+    "archive": "DEADWIRE-TOXIC-SIGNAL-v1.2.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "DEADBYTE",
+    "title": "DIGITAL AFTERLIFE",
+    "candidate_version": "3.18",
+    "archive": "DEADBYTE-v3_18-ARCHIVE-IT-LIVE-REAPER-PACK.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "GHOSTSTORM",
+    "title": "DEAD AIR PROTOCOL",
+    "candidate_version": "2.1",
+    "archive": "GHOSTSTORM-DEAD-AIR-PROTOCOL-v2.1-RECOVERY-20261124T021134Z.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "RAINBOW",
+    "title": "TERMINAL ADD-ON",
+    "candidate_version": "0.3",
+    "archive": "SCARLETVOID-RAINBOW-TERMINAL-ADDON-v0.3.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "NEMESIS",
+    "title": "SECURITY LAB",
+    "candidate_version": "1.0.4",
+    "archive": "NEMESIS-NEW-SANDBOX-2-VAULT.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "BLACK-ICE",
+    "title": "TOXIC MATRIX",
+    "candidate_version": "6",
+    "archive": "BLACKICE-TOXIC-MATRIX-CONSOLE-v6.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "VOIDSTING",
+    "title": "SCORPION",
+    "candidate_version": "1.5.0",
+    "archive": "VOIDSTING-v1.5.0-EVIDENCE-GUARD-TEST-BUILD.zip",
+    "status": "unverified candidate; source not included"
+  },
+  {
+    "tool": "BLACKSWARM",
+    "title": "SKULL SWARM",
+    "candidate_version": "0.7.9",
+    "archive": "BLACKSWARM-LAB-v0.7.9-PROFILE-HIVE-EXPANDED.zip",
+    "status": "unverified candidate; source not included"
+  }
+]

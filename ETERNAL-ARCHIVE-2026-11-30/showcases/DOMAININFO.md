@@ -1,6 +1,6 @@
 # 🟣 DOMAININFO // PURPLE VENOM
 
-[Official guest setup and 20 recipes](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/DOMAININFO-GUEST.md)
+[Official guest setup and 20 recipes](https://github.com/Hellfire13666/DOMAININFO-PURPLE-VENOM)
 
 [Preserved guest source](../snapshots/DOMAININFO/guest/) · [Build record](../snapshots/DOMAININFO/BUILD-RECORD.md)
 

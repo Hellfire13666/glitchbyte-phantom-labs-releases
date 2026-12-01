@@ -130,3 +130,11 @@ Each version records the exact Git source commit, tracked-file list, per-file SH
 The Cultivation Room is part of Headquarters, not a separate source repository. Every standalone future tool repo must be added explicitly to the snapshot allowlist before its files are protected.
 
 **GlitchByte Phantom Labs • Official versioned source and artwork safety zone**
+
+## ☣️ GLITCHBYTE // GUEST HEXCODEX
+
+**EASY FOUR · ONE PASTE · ONE-WORD START · FIVE RECIPES**
+
+[🧬 Guest installation and recipe directory](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md) · [📜 Mandatory Build Charter](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/PHANTOM_LABS_MANDATORY_BUILD_CHARTER.md)
+
+Every independently published tool must have a real guest-accessible installation guide, a simple launcher, five verified usage recipes, and clear Linux/Windows/WSL or browser compatibility. The Easy Four format is clone, enter folder, run the actual `install.sh`, then start with the tool's one-word command, where supported. Existing tools without a verified package or launcher remain pending; this navigation notice does not certify them as installed or released. Preserve prior releases and artwork.

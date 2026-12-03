@@ -1,26 +1,26 @@
 {
   "backups": [
     {
-      "archive_path": "snapshots/2026-12-02/glitchbyte-phantom-labs-7cc325b0ceea.zip",
-      "archive_sha256": "bb13b090dba7052aa6f2ea30a0b8df0cbd0443b7706aed7b4a32908d3e4892d4",
+      "archive_path": "snapshots/2026-12-03/glitchbyte-phantom-labs-aba2cb0215ed.zip",
+      "archive_sha256": "86d1d9aa332c1daa882e7ba44570e7decb9320895e4020572010d7593f0684ed",
       "file_count": 233,
-      "manifest_path": "snapshots/2026-12-02/glitchbyte-phantom-labs-7cc325b0ceea.manifest.json",
+      "manifest_path": "snapshots/2026-12-03/glitchbyte-phantom-labs-aba2cb0215ed.manifest.json",
       "repository": "Hellfire13666/glitchbyte-phantom-labs",
-      "source_commit": "7cc325b0ceea427a1ef89cf3c75ac31e13d2c89c",
-      "source_url": "https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/7cc325b0ceea427a1ef89cf3c75ac31e13d2c89c"
+      "source_commit": "aba2cb0215ed7ed8d6de51effe889b09a72da3db",
+      "source_url": "https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/aba2cb0215ed7ed8d6de51effe889b09a72da3db"
     },
     {
-      "archive_path": "snapshots/2026-10-28/rosieriot-overdrive-2026-5f806e759ad1.zip",
-      "archive_sha256": "b8401bf43f8381f4dbd7e453e5e5df6be2395bdf2044b342b119431a2f4f8874",
+      "archive_path": "snapshots/2026-12-03/rosieriot-overdrive-2026-bbce9cd68c6b.zip",
+      "archive_sha256": "b8276432bf55b64792716eec19f011c52bfe83632f30ed980c8818bfe325d9c4",
       "file_count": 14,
-      "manifest_path": "snapshots/2026-10-28/rosieriot-overdrive-2026-5f806e759ad1.manifest.json",
+      "manifest_path": "snapshots/2026-12-03/rosieriot-overdrive-2026-bbce9cd68c6b.manifest.json",
       "repository": "Hellfire13666/rosieriot-overdrive-2026",
-      "source_commit": "5f806e759ad1b17d837152722f6479a56724e5b7",
-      "source_url": "https://github.com/Hellfire13666/rosieriot-overdrive-2026/tree/5f806e759ad1b17d837152722f6479a56724e5b7"
+      "source_commit": "bbce9cd68c6ba479154948e3c28319cd8ef0f972",
+      "source_url": "https://github.com/Hellfire13666/rosieriot-overdrive-2026/tree/bbce9cd68c6ba479154948e3c28319cd8ef0f972"
     }
   ],
   "checksum_file": "snapshots/SHA256SUMS.txt",
-  "created_utc": "2026-12-02T00:02:04.574498+00:00",
+  "created_utc": "2026-12-03T05:18:25.863588+00:00",
   "notice": "Only committed, public GitHub files are covered; keep a second copy offline.",
   "schema_version": 1
 }

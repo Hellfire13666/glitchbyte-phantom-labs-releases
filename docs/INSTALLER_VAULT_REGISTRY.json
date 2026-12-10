@@ -40,6 +40,16 @@
       "checksum": "HEXBZ-LIVE-COMMAND-DECK-v0.1.0.sha256",
       "archive_sha256": "6439e4cd2b6d275b189a18dfc41a262ddcc62dcd1aa4ffb01b67a25ac9906f78",
       "checksum_sha256": "34c328639a1388ab3b93a41469812ea4e1dc78b57517eb5cc453ca5f4af63a8f"
+    },
+    {
+      "slug": "phantom-core",
+      "version": "v1.0.0",
+      "repo": "Hellfire13666/PHANTOM-CORE",
+      "tag": "v1.0.0",
+      "archive": "PHANTOM-CORE-v1.0.0.zip",
+      "checksum": "PHANTOM-CORE-v1.0.0.zip.sha256",
+      "archive_sha256": "e8dbf9a5d0d2afb1848e331595ebbb70d611e49ff41bd20865b19a5039814a01",
+      "checksum_sha256": "64256b613fe0f5c4720c780ead3595a4f4ce4733a917899f067035a283268ad4"
     }
   ]
 }

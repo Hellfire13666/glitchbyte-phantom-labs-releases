@@ -1,13 +1,13 @@
 {
   "backups": [
     {
-      "archive_path": "snapshots/2026-12-05/glitchbyte-phantom-labs-5c5413d6388a.zip",
-      "archive_sha256": "8814c7ddcc75fb10298b79475fbfd65f9e51ae5fb209b5e497193a8a2180049f",
-      "file_count": 233,
-      "manifest_path": "snapshots/2026-12-05/glitchbyte-phantom-labs-5c5413d6388a.manifest.json",
+      "archive_path": "snapshots/2026-12-10/glitchbyte-phantom-labs-8e33ffcc5e68.zip",
+      "archive_sha256": "285fe2fa64bf4a389b2c257bd7d68ae89fae0200d083e8984476cf5e41490c60",
+      "file_count": 234,
+      "manifest_path": "snapshots/2026-12-10/glitchbyte-phantom-labs-8e33ffcc5e68.manifest.json",
       "repository": "Hellfire13666/glitchbyte-phantom-labs",
-      "source_commit": "5c5413d6388a044f5bccc90d8b76164caad04566",
-      "source_url": "https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/5c5413d6388a044f5bccc90d8b76164caad04566"
+      "source_commit": "8e33ffcc5e684938be94ca7ff13015798a2d4822",
+      "source_url": "https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/8e33ffcc5e684938be94ca7ff13015798a2d4822"
     },
     {
       "archive_path": "snapshots/2026-12-03/rosieriot-overdrive-2026-bbce9cd68c6b.zip",
@@ -20,7 +20,7 @@
     }
   ],
   "checksum_file": "snapshots/SHA256SUMS.txt",
-  "created_utc": "2026-12-05T14:31:13.649881+00:00",
+  "created_utc": "2026-12-10T21:02:09.672159+00:00",
   "notice": "Only committed, public GitHub files are covered; keep a second copy offline.",
   "schema_version": 1
 }

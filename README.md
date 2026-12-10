@@ -6,6 +6,18 @@
 [![Page Views](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHellfire13666%2Fglitchbyte-phantom-labs-releases&label=PAGE%20VIEWS&icon=emoji-smile&color=%23FF1493&style=flat-square)](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases)
 <!-- GLITCHBYTE-VISITOR-BADGE:END -->
 
+## ☣️ PHANTOM CORE // DUAL REALITY v1.0.0
+
+**GLITCHBYTE // NATIVE C LAB · GENESIS PROJECT 001 · MIT · December 10, 2026**
+
+<a href="installers/phantom-core/v1.0.0/"><img src="https://raw.githubusercontent.com/Hellfire13666/PHANTOM-CORE/v1.0.0/assets/PHANTOM-CORE-TERMINAL.png" alt="PHANTOM CORE original artwork" width="720"></a>
+
+**Archived:** 2,036,800-byte source and installer ZIP, plus its checksum. Both files are present in the versioned Installer Vault and both SHA-256 entries match the official release asset digests. Six modules, eight diagnostic features, live and fictional Ghost modes.
+
+[📦 Open preserved ZIP and checksum](installers/phantom-core/v1.0.0/) · [🔏 Vault checksums](installers/SHA256SUMS.txt) · [☣️ Official release](https://github.com/Hellfire13666/PHANTOM-CORE/releases/tag/v1.0.0) · [📖 Showcase and installation recipes](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/PHANTOM-CORE.md)
+
+
+
 
 <div align="center">
 

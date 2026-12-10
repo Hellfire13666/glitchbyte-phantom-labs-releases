@@ -39,6 +39,16 @@
       "slug": "hexbazaar-live-command-deck",
       "tag": "v0.1.0",
       "version": "v0.1.0"
+    },
+    {
+      "archive": "PHANTOM-CORE-v1.0.0.zip",
+      "archive_sha256": "e8dbf9a5d0d2afb1848e331595ebbb70d611e49ff41bd20865b19a5039814a01",
+      "checksum": "PHANTOM-CORE-v1.0.0.zip.sha256",
+      "checksum_sha256": "64256b613fe0f5c4720c780ead3595a4f4ce4733a917899f067035a283268ad4",
+      "repo": "Hellfire13666/PHANTOM-CORE",
+      "slug": "phantom-core",
+      "tag": "v1.0.0",
+      "version": "v1.0.0"
     }
   ],
   "schema_version": 1

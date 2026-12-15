@@ -166,3 +166,17 @@ Linux research cockpit featuring Privacy Prism, Voidreign, Violet Shell, Chromat
 **Recovery status:** Reference to the original repository only; an independent executable backup and checksum have not been verified.
 
 <!-- VOIDVENOM:END -->
+
+<!-- PARANOIA:START -->
+## 🌈 PARANOIA PROTOCOL // UNIFIED SWEET SPOT
+
+[![PARANOIA PROTOCOL](https://raw.githubusercontent.com/Hellfire13666/PARANOIA-PROTOCOL/main/assets/PARANOIA-BANNER.png)](https://github.com/Hellfire13666/PARANOIA-PROTOCOL)
+
+**CHROMATIC PSYCHOSIS · December 2026**
+
+20 cockpit slots · 17/20 reactor · C + Python + HTML
+
+[Official repository and research catalog](https://github.com/Hellfire13666/PARANOIA-PROTOCOL)
+
+Public installer and verified release archive pending.
+<!-- PARANOIA:END -->

@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "docs/INSTALLER_VAULT_REGISTRY.json"
+      - "archive/docs/INSTALLER_VAULT_REGISTRY.json"
       - ".github/workflows/archive-installers.yml"
       - ".github/scripts/archive_public_installers.py"
       - ".github/scripts/test_installer_vault.py"
@@ -40,14 +40,14 @@ jobs:
 
       - name: Verify every archived release hash
         run: |
-          cd installers
+          cd archive/installers
           sha256sum --check SHA256SUMS.txt
 
       - name: Publish immutable versioned installer archives
         run: |
           git config user.name "glitchbyte-vault-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add installers
+          git add archive/installers
           if git diff --cached --quiet; then
             echo "No new approved installers; verified existing copies."
           else

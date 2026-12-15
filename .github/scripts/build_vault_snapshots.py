@@ -42,8 +42,8 @@ def json_write(path: Path, value: dict) -> None:
 
 def main() -> None:
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    date_dir = ROOT / "snapshots" / stamp
-    latest = ROOT / "snapshots" / "latest.json"
+    date_dir = ROOT / "archive" / "snapshots" / stamp
+    latest = ROOT / "archive" / "snapshots" / "latest.json"
     previous = json.loads(latest.read_text(encoding="utf-8")) if latest.is_file() else {}
     previous_items = {x["repository"].split("/")[-1]: x for x in previous.get("backups", [])}
     jobs = []
@@ -111,7 +111,7 @@ def main() -> None:
 
     # Include all archives (new and previously current), each with an exact checksum.
     all_current = [ROOT / x["archive_path"] for x in jobs]
-    sums = ROOT / "snapshots" / "SHA256SUMS.txt"
+    sums = ROOT / "archive" / "snapshots" / "SHA256SUMS.txt"
     sums.parent.mkdir(parents=True, exist_ok=True)
     sums.write_text(
         "".join(f"{sha256(p)}  {p.relative_to(sums.parent).as_posix()}\n" for p in all_current),

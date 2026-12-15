@@ -12,8 +12,8 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-REGISTRY = Path('docs/INSTALLER_VAULT_REGISTRY.json')
-VAULT = Path('installers')
+REGISTRY = Path('archive/docs/INSTALLER_VAULT_REGISTRY.json')
+VAULT = Path('archive/installers')
 MAX_DOWNLOAD_BYTES = 90 * 1024 * 1024
 
 

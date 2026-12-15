@@ -10,11 +10,11 @@
 
 **GLITCHBYTE // NATIVE C LAB · GENESIS PROJECT 001 · MIT · December 10, 2026**
 
-<a href="installers/phantom-core/v1.0.0/"><img src="https://raw.githubusercontent.com/Hellfire13666/PHANTOM-CORE/v1.0.0/assets/PHANTOM-CORE-TERMINAL.png" alt="PHANTOM CORE original artwork" width="720"></a>
+<a href="archive/installers/phantom-core/v1.0.0/"><img src="https://raw.githubusercontent.com/Hellfire13666/PHANTOM-CORE/v1.0.0/assets/PHANTOM-CORE-TERMINAL.png" alt="PHANTOM CORE original artwork" width="720"></a>
 
 **Archived:** 2,036,800-byte source and installer ZIP, plus its checksum. Both files are present in the versioned Installer Vault and both SHA-256 entries match the official release asset digests. Six modules, eight diagnostic features, live and fictional Ghost modes.
 
-[📦 Open preserved ZIP and checksum](installers/phantom-core/v1.0.0/) · [🔏 Vault checksums](installers/SHA256SUMS.txt) · [☣️ Official release](https://github.com/Hellfire13666/PHANTOM-CORE/releases/tag/v1.0.0) · [📖 Showcase and installation recipes](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/PHANTOM-CORE.md)
+[📦 Open preserved ZIP and checksum](archive/installers/phantom-core/v1.0.0/) · [🔏 Vault checksums](archive/installers/SHA256SUMS.txt) · [☣️ Official release](https://github.com/Hellfire13666/PHANTOM-CORE/releases/tag/v1.0.0) · [📖 Showcase and installation recipes](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/PHANTOM-CORE.md)
 
 
 
@@ -50,27 +50,27 @@ Our [Build → Run → Publish → Vault standard](https://github.com/Hellfire13
 
 ## 🌹 New: Installer Vault for every approved public release
 
-The [Installer Vault registry and recovery rules](docs/INSTALLER_VAULT.md) establish a second, separate archive for **official, approved tool installation ZIPs and checksum files**, not just Git source snapshots. The [approved archiver workflow](.github/workflows/archive-installers.yml) verifies SHA-256 hashes, preserves each unique version without overwriting the previous one, and builds an [installer catalog](installers/index.json) and [installer checksums](installers/SHA256SUMS.txt) **when it has successfully run**.
+The [Installer Vault registry and recovery rules](archive/docs/INSTALLER_VAULT.md) establish a second, separate archive for **official, approved tool installation ZIPs and checksum files**, not just Git source snapshots. The [approved archiver workflow](.github/workflows/archive-installers.yml) verifies SHA-256 hashes, preserves each unique version without overwriting the previous one, and builds an [installer catalog](archive/installers/index.json) and [installer checksums](archive/installers/SHA256SUMS.txt) **when it has successfully run**.
 
-**First independently archived installer: [GlitchByte Master Hub v0.2.0](installers/glitchbyte-phantom-labs-master-hub/v0.2.0/)**. Its actual ZIP (981,915 bytes), matching `.sha256`, [installer index](installers/index.json), and [SHA-256 manifest](installers/SHA256SUMS.txt) are present and passed the [archive workflow](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39611133094). This is a verified secondary copy, separate from the [official public release](https://github.com/Hellfire13666/glitchbyte-phantom-labs/releases/tag/master-hub-v0.2.0).
+**First independently archived installer: [GlitchByte Master Hub v0.2.0](archive/installers/glitchbyte-phantom-labs-master-hub/v0.2.0/)**. Its actual ZIP (981,915 bytes), matching `.sha256`, [installer index](archive/installers/index.json), and [SHA-256 manifest](archive/installers/SHA256SUMS.txt) are present and passed the [archive workflow](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39611133094). This is a verified secondary copy, separate from the [official public release](https://github.com/Hellfire13666/glitchbyte-phantom-labs/releases/tag/master-hub-v0.2.0).
 
 **Permanent rule:** every future publicly approved new tool/release receives its own versioned install package, one-square beginner installer, unique landing/recipe page in the Master Hub, and an independently verified Vault copy. **New local installs are not automatically uploaded**; only public release assets explicitly added to the registry are mirrored. Unpublished PHANTOM SPINE candidates and all private reports remain local.
 
 ## 👻 PHANTOM SPINE v0.2.0 safely mirrored in the Installer Vault
 
-**Verified October 21, 2026:** The independent, approved [PHANTOM SPINE Live Signal v0.2.0 public release](https://github.com/Hellfire13666/phantom-spine-live-signal-2026/releases/tag/v0.2.0) is now physically mirrored as [a separate versioned Installer Vault ZIP and checksum](installers/phantom-spine-live-signal/v0.2.0/), alongside the existing Master Hub installer. The [passing archive run #39650838678](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39650838678) performed installer regression tests, fetched only the approved public assets, checked both SHA-256 hashes and ZIP integrity, and committed immutable versioned files.
+**Verified October 21, 2026:** The independent, approved [PHANTOM SPINE Live Signal v0.2.0 public release](https://github.com/Hellfire13666/phantom-spine-live-signal-2026/releases/tag/v0.2.0) is now physically mirrored as [a separate versioned Installer Vault ZIP and checksum](archive/installers/phantom-spine-live-signal/v0.2.0/), alongside the existing Master Hub installer. The [passing archive run #39650838678](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39650838678) performed installer regression tests, fetched only the approved public assets, checked both SHA-256 hashes and ZIP integrity, and committed immutable versioned files.
 
-**Actual ZIP:** 3,758,458 bytes, SHA-256 `946262cad583f4a22d82091a805da089b6ef68c16815316772f45fb51e87a4f7`. The matching official `.sha256` file is stored next to it. Confirm both against [Installer Vault SHA256SUMS](installers/SHA256SUMS.txt) or the machine-readable [installer catalog](installers/index.json). Your original Master Hub backup is untouched.
+**Actual ZIP:** 3,758,458 bytes, SHA-256 `946262cad583f4a22d82091a805da089b6ef68c16815316772f45fb51e87a4f7`. The matching official `.sha256` file is stored next to it. Confirm both against [Installer Vault SHA256SUMS](archive/installers/SHA256SUMS.txt) or the machine-readable [installer catalog](archive/installers/index.json). Your original Master Hub backup is untouched.
 
 No private desktop screenshots, credentials, reports or uncommitted local installations were archived. The selected Rosie-and-glowing-spine image is part of the approved public release ZIP. Keep a separate trusted offline backup, too.
 
 ## 🔐 Newest Master Hub: v0.3.0 is safely archived
 
-The [public Master Hub v0.3.0 release](https://github.com/Hellfire13666/glitchbyte-phantom-labs/releases/tag/master-hub-v0.3.0) and its **actual SHA-256-verified separate [Installer Vault backup](installers/glitchbyte-phantom-labs-master-hub/v0.3.0/)** are complete. The [successful archiving workflow](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39665211599) verified both the 4,419,234-byte ZIP and checksum and preserved earlier installer backups. It includes the approved Rosie + PHANTOM SPINE art and professional live recipes.
+The [public Master Hub v0.3.0 release](https://github.com/Hellfire13666/glitchbyte-phantom-labs/releases/tag/master-hub-v0.3.0) and its **actual SHA-256-verified separate [Installer Vault backup](archive/installers/glitchbyte-phantom-labs-master-hub/v0.3.0/)** are complete. The [successful archiving workflow](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39665211599) verified both the 4,419,234-byte ZIP and checksum and preserved earlier installer backups. It includes the approved Rosie + PHANTOM SPINE art and professional live recipes.
 
 ## 🌹 HEXBAZAAR Live Deck v0.1.0 independently archived
 
-The owner's [official HEXBAZAAR Live Command Deck v0.1.0](https://github.com/Hellfire13666/hexbazaar-live-command-deck-2026/releases/tag/v0.1.0) is now backed up as a physically verified ZIP and checksum in the [versioned HEXBAZAAR Installer Vault folder](installers/hexbazaar-live-command-deck/v0.1.0/). The [approved archive workflow #39674856072](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39674856072) completed successfully. **All three earlier published installer archives remain preserved.** HEXBAZAAR Deck is a companion to the owner's separately installed live research engine.
+The owner's [official HEXBAZAAR Live Command Deck v0.1.0](https://github.com/Hellfire13666/hexbazaar-live-command-deck-2026/releases/tag/v0.1.0) is now backed up as a physically verified ZIP and checksum in the [versioned HEXBAZAAR Installer Vault folder](archive/installers/hexbazaar-live-command-deck/v0.1.0/). The [approved archive workflow #39674856072](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39674856072) completed successfully. **All three earlier published installer archives remain preserved.** HEXBAZAAR Deck is a companion to the owner's separately installed live research engine.
 
 
 <!-- ETERNAL-ARCHIVE:START -->
@@ -80,18 +80,18 @@ The owner's [official HEXBAZAAR Live Command Deck v0.1.0](https://github.com/Hel
 
 | Project | Showcase | Build record |
 | --- | --- | --- |
-| **DORKREIGN** · Toxic Index | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md) |
-| **TOXICSTING** · Word Search | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md) |
-| **DEADWIRE** · Toxic Signal | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md) |
-| **DEADBYTE** · Digital Afterlife | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md) |
-| **GHOSTSTORM** · Dead Air Protocol | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md) |
-| **RAINBOW** · Terminal Add-on | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md) |
-| **NEMESIS** · Security Lab | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md) |
-| **BLACK-ICE** · Toxic Matrix | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md) |
-| **VOIDSTING** · Scorpion | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md) |
-| **BLACKSWARM** · Skull Swarm | [Documentation](ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) | [Version record](ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md) |
+| **DORKREIGN** · Toxic Index | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/DORKREIGN.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/DORKREIGN/BUILD-RECORD.md) |
+| **TOXICSTING** · Word Search | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/TOXICSTING.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/TOXICSTING/BUILD-RECORD.md) |
+| **DEADWIRE** · Toxic Signal | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADWIRE.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADWIRE/BUILD-RECORD.md) |
+| **DEADBYTE** · Digital Afterlife | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/DEADBYTE.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/DEADBYTE/BUILD-RECORD.md) |
+| **GHOSTSTORM** · Dead Air Protocol | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/GHOSTSTORM.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/GHOSTSTORM/BUILD-RECORD.md) |
+| **RAINBOW** · Terminal Add-on | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/RAINBOW.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/RAINBOW/BUILD-RECORD.md) |
+| **NEMESIS** · Security Lab | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/NEMESIS.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/NEMESIS/BUILD-RECORD.md) |
+| **BLACK-ICE** · Toxic Matrix | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACK-ICE.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACK-ICE/BUILD-RECORD.md) |
+| **VOIDSTING** · Scorpion | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/VOIDSTING.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/VOIDSTING/BUILD-RECORD.md) |
+| **BLACKSWARM** · Skull Swarm | [Documentation](archive/ETERNAL-ARCHIVE-2026-11-30/showcases/BLACKSWARM.md) | [Version record](archive/ETERNAL-ARCHIVE-2026-11-30/snapshots/BLACKSWARM/BUILD-RECORD.md) |
 
-[Collection index](ETERNAL-ARCHIVE-2026-11-30/README.md) · [Recovery guide](ETERNAL-ARCHIVE-2026-11-30/docs/RESTORE_GUIDE.md) · [Manifest](ETERNAL-ARCHIVE-2026-11-30/latest.json) · [Documentation checksums](ETERNAL-ARCHIVE-2026-11-30/SHA256SUMS)
+[Collection index](archive/ETERNAL-ARCHIVE-2026-11-30/README.md) · [Recovery guide](archive/ETERNAL-ARCHIVE-2026-11-30/docs/RESTORE_GUIDE.md) · [Manifest](archive/ETERNAL-ARCHIVE-2026-11-30/latest.json) · [Documentation checksums](archive/ETERNAL-ARCHIVE-2026-11-30/SHA256SUMS)
 
 Archive status: documentation collection; executable backups are indexed separately after verification.
 <!-- ETERNAL-ARCHIVE:END -->
@@ -100,11 +100,11 @@ Archive status: documentation collection; executable backups are indexed separat
 
 | Destination | Open |
 | --- | --- |
-| 📦 **Latest verified backup index** | [snapshots/latest.json](snapshots/latest.json) |
-| 🗃️ **Versioned backup ZIP archives** | [Browse all snapshots](snapshots/) |
-| 🔏 **SHA-256 checksums** | [SHA256SUMS.txt](snapshots/SHA256SUMS.txt) |
-| 🧭 **Restore and verify instructions** | [Recovery guide](docs/RESTORE_GUIDE.md) |
-| 🗂️ **Find any of the 24 tools** | [Tool-by-tool recovery index](docs/TOOL_RECOVERY_INDEX.md) |
+| 📦 **Latest verified backup index** | [snapshots/latest.json](archive/snapshots/latest.json) |
+| 🗃️ **Versioned backup ZIP archives** | [Browse all snapshots](archive/snapshots/) |
+| 🔏 **SHA-256 checksums** | [SHA256SUMS.txt](archive/snapshots/SHA256SUMS.txt) |
+| 🧭 **Restore and verify instructions** | [Recovery guide](archive/docs/RESTORE_GUIDE.md) |
+| 🗂️ **Find any of the 24 tools** | [Tool-by-tool recovery index](archive/docs/TOOL_RECOVERY_INDEX.md) |
 | ⚙️ **Back up now / Actions log** | [Run Phantom Vault Versioned Backups](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/workflows/vault-backup.yml) |
 | 📤 **Direct Vault upload door** | [Upload files](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/upload/main) |
 
@@ -114,12 +114,12 @@ Archive status: documentation collection; executable backups are indexed separat
 
 | Backup | Download / inspect | Complete manifest |
 | --- | --- | --- |
-| 👻 **Phantom Labs HQ** · 147 committed files (27 image assets), source `4be41644437e` | [📥 Full archive ZIP](snapshots/2026-10-19/glitchbyte-phantom-labs-4be41644437e.zip) | [SHA-256 file manifest](snapshots/2026-10-19/glitchbyte-phantom-labs-4be41644437e.manifest.json) |
-| ⚡ **RosieRiot Overdrive** · 14 committed files (4 image assets), source `d82fc9402d60` | [📥 Full archive ZIP](snapshots/2026-10-19/rosieriot-overdrive-2026-d82fc9402d60.zip) | [SHA-256 file manifest](snapshots/2026-10-19/rosieriot-overdrive-2026-d82fc9402d60.manifest.json) |
+| 👻 **Phantom Labs HQ** · 147 committed files (27 image assets), source `4be41644437e` | [📥 Full archive ZIP](archive/snapshots/2026-10-19/glitchbyte-phantom-labs-4be41644437e.zip) | [SHA-256 file manifest](archive/snapshots/2026-10-19/glitchbyte-phantom-labs-4be41644437e.manifest.json) |
+| ⚡ **RosieRiot Overdrive** · 14 committed files (4 image assets), source `d82fc9402d60` | [📥 Full archive ZIP](archive/snapshots/2026-10-19/rosieriot-overdrive-2026-d82fc9402d60.zip) | [SHA-256 file manifest](archive/snapshots/2026-10-19/rosieriot-overdrive-2026-d82fc9402d60.manifest.json) |
 
-**Checksums and publication passed:** [Matching SHA-256 digests](snapshots/SHA256SUMS.txt) · [Successful versioned backup workflow #39329790920](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39329790920). Both source-commit SHAs matched their repositories' main-branch heads during the October 19 check; the recorded ZIPs and manifests are present. The workflow's archive-integrity check, checksum check, and publication step all passed.
+**Checksums and publication passed:** [Matching SHA-256 digests](archive/snapshots/SHA256SUMS.txt) · [Successful versioned backup workflow #39329790920](https://github.com/Hellfire13666/glitchbyte-phantom-labs-releases/actions/runs/39329790920). Both source-commit SHAs matched their repositories' main-branch heads during the October 19 check; the recorded ZIPs and manifests are present. The workflow's archive-integrity check, checksum check, and publication step all passed.
 
-Older snapshots remain in [snapshots](snapshots/). Always consult [latest.json](snapshots/latest.json) before restoring, since subsequent source changes require new backups. The original **local** Triad Forge installation/ZIP, as opposed to published committed source files, is not covered by this hosted archive.
+Older snapshots remain in [snapshots](archive/snapshots/). Always consult [latest.json](archive/snapshots/latest.json) before restoring, since subsequent source changes require new backups. The original **local** Triad Forge installation/ZIP, as opposed to published committed source files, is not covered by this hosted archive.
 
 ## What is preserved
 

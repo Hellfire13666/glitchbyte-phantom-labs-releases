@@ -34,14 +34,14 @@ jobs:
 
       - name: Confirm generated checksums
         run: |
-          cd snapshots
+          cd archive/snapshots
           sha256sum --check SHA256SUMS.txt
 
       - name: Publish versioned backups
         run: |
           git config user.name "glitchbyte-vault-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snapshots
+          git add archive/snapshots
           if git diff --cached --quiet; then
             echo "All current source commits already backed up and verified."
           else

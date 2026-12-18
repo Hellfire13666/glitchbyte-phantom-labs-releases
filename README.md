@@ -184,16 +184,16 @@ Public installer and verified release archive pending.
 <!-- STRATOSICK:START -->
 ## 🌩️ STRATOSICK // ATMOSPHERIC OBSERVATION LABORATORY
 
-[![Original STRATOSICK atmospheric laboratory artwork](https://raw.githubusercontent.com/Hellfire13666/glitchbyte-phantom-labs/main/tools/stratosick/assets/stormwatch.png)](https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/main/tools/stratosick)
+[![Original STRATOSICK atmospheric laboratory artwork](https://raw.githubusercontent.com/Hellfire13666/STRATOSICK/main/assets/stormwatch.png)](https://github.com/Hellfire13666/STRATOSICK)
 
 **ATLAS ASCENSION · FINAL SWEET SPOT · December 2026** · Python + HTML + JavaScript · Local browser viewer
 
 *The sky is a living organism.*
 
-[**⚡ Official STRATOSICK showcase and one-paste launch**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/main/tools/stratosick) · [**🌍 Black Atlas artwork**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/tools/stratosick/assets/atlas.webp) · [**🧬 Source and offline tests**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/tree/main/tools/stratosick)
+[**⚡ Official STRATOSICK showcase and one-paste launch**](https://github.com/Hellfire13666/STRATOSICK) · [**🌍 Black Atlas artwork**](https://github.com/Hellfire13666/STRATOSICK/blob/main/assets/atlas.webp) · [**🧬 Source and offline tests**](https://github.com/Hellfire13666/STRATOSICK)
 
-Black Atlas, World Search, atmospheric estimates, radar views and Underground Signal local news. Original artwork preserved in the HQ source repository.
+Black Atlas, World Search, atmospheric estimates, radar views and Underground Signal local news. Original artwork preserved in the standalone STRATOSICK repository and mirrored in HQ.
 
-**Recovery status:** A release ZIP was verified in the creator's two local vault folders. **No independent archive has yet been verified inside this public Backup HQ repository.** The links above point to the source in HQ, not a Backup HQ ZIP.
+**Recovery status:** A release ZIP was verified in the creator's two local vault folders. **No independent archive has yet been verified inside this public Backup HQ repository.** The links above point to the standalone source repository, not a Backup HQ ZIP.
 
 <!-- STRATOSICK:END -->

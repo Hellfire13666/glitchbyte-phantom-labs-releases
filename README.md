@@ -197,3 +197,35 @@ Black Atlas, World Search, atmospheric estimates, radar views and Underground Si
 **Recovery status:** A release ZIP was verified in the creator's two local vault folders. **No independent archive has yet been verified inside this public Backup HQ repository.** The links above point to the standalone source repository, not a Backup HQ ZIP.
 
 <!-- STRATOSICK:END -->
+
+<!-- GHOSTSTORM-SISTERS:START -->
+## 👻 GHOSTSTORM // DEAD AIR PROTOCOL
+
+**💜 ORIGINAL LINUX EDITION · GLITCHBYTE LABS · December 2026**
+
+[![Original Neon Ghost Map artwork](https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES/main/Screenshot%202026-12-22%20215431.png)](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES)
+
+*The air is dead. The ghosts are live.*
+
+Six grouped modules · Original neon Ghost Map · HEXCODEX identity.
+
+[**👻 Official DEAD AIR repository**](https://github.com/Hellfire13666/GHOSTSTORM-DEAD-AIR-MODULES)
+
+---
+
+## 🌈 GHOSTSTORM // AFTERSHOCK
+
+**💚 WINDOWS SISTER EDITION · GLITCHBYTE LABS · December 2026**
+
+[![Original AFTERSHOCK fractured Earth artwork](https://raw.githubusercontent.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK/main/Ghoststorm%20aftershock%20over%20fractured%20Earth.png)](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK)
+
+*The world never stops transmitting.*
+
+Windows + Ubuntu WSL2 · Spectral world atlas · Nine themed stations.
+
+[**💚 Official AFTERSHOCK repository**](https://github.com/Hellfire13666/GHOSTSTORM-AFTERSHOCK)
+
+**TWO EDITIONS · ONE GHOSTSTORM UNIVERSE**
+<!-- GHOSTSTORM-SISTERS:END -->
+
+*Showcase links only; no independent recovery archive added.*
